@@ -1,10 +1,10 @@
 +# Архив задач
 
-Завершённые задачи, перенесённые из Linear. Исходные карточки и связанные pull request сохранены в каждой странице.
+Задачи, перенесённые из Linear (завершённые, отменённые, дубликаты). Исходные карточки и связанные pull request сохранены в каждой странице.
 
-Всего задач: 41.
+Всего задач: 49 (41 завершена, 7 отменено, 1 дубликат).
 
-## Задачи
+## Задачи (завершённые)
 
 - [LOS-38 — FW-RF10: Replace Result<T,E> with std::expected (phase 1 — platform/protocol)](Archive-LOS-38) — завершена 2026-07-26.
 - [LOS-41 — RFC-0004: Experiment control architecture exploration (docs workspace)](Archive-LOS-41) — завершена 2026-07-09.
@@ -47,3 +47,17 @@
 - [LOS-192 — BUG: stale active_project_id в localStorage переживает logout — спурьезные 403 у следующего пользователя](Archive-LOS-192) — завершена 2026-07-16.
 - [LOS-89 — backend-common: единая реализация Idempotency-Key (сейчас две независимые)](Archive-LOS-89) — завершена 2026-07-13.
 - [LOS-107 — firmware: извлечь общий код rc_vehicle и bench_controller в разделяемую библиотеку](Archive-LOS-107) — завершена 2026-07-11.
+
+## Задачи (отменённые)
+
+- [LOS-183 — release: выкатка Portal после завершения Playwright-тестирования](Archive-LOS-183) — отменена 2026-08-20.
+- [LOS-151 — auth: SMTP integration for password reset](Archive-LOS-151) — отменена 2026-08-16.
+- [LOS-157 — observability: SLO/SLI monitoring setup](Archive-LOS-157) — отменена 2026-08-14.
+- [LOS-152 — backend(experiment-service): auto-complete timeout for runs](Archive-LOS-152) — отменена 2026-08-14.
+- [LOS-155 — frontend: telemetry right panel — sparklines and latency](Archive-LOS-155) — отменена 2026-08-14.
+- [LOS-153 — frontend: auto-complete countdown UI for runs](Archive-LOS-153) — отменена 2026-08-14.
+- [LOS-154 — improvement: last activity column in Users table](Archive-LOS-154) — отменена 2026-08-14.
+
+## Задачи (дубликаты)
+
+- [LOS-249 — Вынести PrintDiagnostics из control loop — стойла 40 мс каждые 5 с](Archive-LOS-249) — дубликат [LOS-252](Archive-LOS-252), отмечена 2026-08-01.
