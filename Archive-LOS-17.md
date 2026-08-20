@@ -29,3 +29,7 @@
 **Зависимости:** ограничение по accel — нет (IMU есть); ограничение по speed — энкодер.
 
 **Источник:** `projects/rc_vehicle/docs/improvement_ideas.md` — идея №3
+
+## Комментарии
+
+**Иван Хохлов, 2026-07-26:** Закрыто после аудита: IMU-based acceleration limiter в Kids Mode реализован и покрыт unit-тестами.

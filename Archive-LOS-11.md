@@ -31,6 +31,10 @@ Kids Mode Phase 1 (MVP) реализован: `KidsModeConfig`, `KidsModeProcess
 
 **Источник:** `projects/rc_vehicle/docs/kids_mode_implementation_phase1.md` — Phase 2
 
+## Комментарии
+
+**Иван Хохлов, 2026-07-26:** Закрыто после аудита: WebSocket-команды `set_kids_preset` и `get_kids_presets`, а также сериализация `kids_mode` уже реализованы в прошивке.
+
 ## Связанные задачи
 
 - Связаны: [LOS-161](Archive-LOS-161)

@@ -30,6 +30,10 @@
 
 **Источник:** `projects/rc_vehicle/docs/kids_mode_implementation_phase1.md` — Testing TODO
 
+## Комментарии
+
+**Иван Хохлов, 2026-07-26:** Закрыто после аудита: `test_kids_mode.cpp` покрывает валидацию, пресеты, лимитеры и runtime-переключение Kids Mode.
+
 ## Связанные задачи
 
 - Связаны: LOS-171
